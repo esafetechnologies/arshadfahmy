@@ -44,9 +44,9 @@ function App() {
         <nav className="site-nav" aria-label="Main navigation">
           <button className="brand" onClick={() => scrollTo('top')} aria-label="Back to top">AF<span>.</span></button>
           <div className="desktop-nav">
-            <button onClick={() => scrollTo('about')}>About</button>
+            <button onClick={() => scrollTo('about')}>Biography</button>
             <button onClick={() => scrollTo('company')}>ESafe</button>
-            <button onClick={() => scrollTo('journey')}>Journey</button>
+            <button onClick={() => scrollTo('thoughts')}>Thoughts &amp; Ideas</button><button onClick={() => scrollTo('journey')}>Leadership</button>
             <button onClick={() => scrollTo('connect')}>Connect</button>
           </div>
           <a className="nav-contact" href="https://lk.linkedin.com/in/arshad-fahmy" target="_blank" rel="noreferrer">View LinkedIn <Arrow /></a>
@@ -56,26 +56,26 @@ function App() {
         </nav>
 
         <div id="mobile-menu" className={`mobile-menu ${menuOpen ? 'is-open' : ''}`} aria-hidden={!menuOpen}>
-          <button onClick={() => scrollTo('about')}>About <Arrow /></button>
+          <button onClick={() => scrollTo('about')}>Biography <Arrow /></button>
           <button onClick={() => scrollTo('company')}>ESafe <Arrow /></button>
-          <button onClick={() => scrollTo('journey')}>Journey <Arrow /></button>
+          <button onClick={() => scrollTo('journey')}>Leadership <Arrow /></button>
           <button onClick={() => scrollTo('connect')}>Connect <Arrow /></button>
         </div>
 
         <div className="hero-grid">
           <div className="hero-copy reveal-up">
-            <h1>Hi, I’m<br /><em>Arshad</em> Fahmy.</h1>
-            <p>Building with software, sport, and community — from Mawanella to the wider world.</p>
+            <h1>Know the<br /><em>ESAFE</em><br />Founder.</h1><p className="founder-identity">Arshad Fahmy <span>Founder &amp; CEO, ESAFE Solutions</span></p>
+            <p>Building with purpose. Leading through action. Explore the story, thinking, and ambition behind ESAFE Solutions.</p>
             <div className="hero-actions">
               <a className="button button--lime button--link" href="https://lk.linkedin.com/in/arshad-fahmy" target="_blank" rel="noreferrer">Connect on LinkedIn <Arrow /></a>
-              <button className="text-link text-link--light" onClick={() => scrollTo('about')}>Explore my story <span>↓</span></button>
+              <button className="text-link text-link--light" onClick={() => scrollTo('about')}>Read my biography <span>↓</span></button>
             </div>
           </div>
 
           <div className="hero-portrait">
             <div className="portrait-line" />
             <img src={heroCutout} alt="Arshad Fahmy in a black suit" />
-            <p className="portrait-caption">INTRODUCTION / 01</p>
+            <p className="portrait-caption">ARSHAD FAHMY / FOUNDER & CEO</p>
           </div>
         </div>
         <button className="scroll-cue" onClick={() => scrollTo('about')}>
@@ -84,12 +84,12 @@ function App() {
       </section>
 
       <section className="about" id="about">
-        <div className="section-number">01 / ABOUT</div>
+        <div className="section-number">01 / BIOGRAPHY</div>
         <div className="about-grid">
-          <h2>Technology,<br />community, and <em>action.</em></h2>
+          <h2>A builder’s mindset.<br />A founder’s <em>purpose.</em></h2>
           <div className="about-copy">
-            <p>At ESafe Solutions, I’m pursuing work that brings technology and people closer together.</p>
-            <p>I’m also completing a BSc in Computer Science at the University of the People, with a focus on software engineering, artificial intelligence, and web development.</p>
+            <p>Arshad Fahmy is the Founder and CEO of ESAFE Solutions. His work brings technology, business, and people together to help startups and growing businesses turn ambition into practical progress.</p>
+            <p>From Mawanella, his journey connects software development, entrepreneurship, and community leadership. His academic path includes a BSc in Computer Science at the University of the People, with a focus on software engineering, artificial intelligence, and web development.</p><p>Beyond business, he serves as Founder and President of Mawanella Basketball Club and Vice President of the Kegalle District Basketball Association. Across these roles, the common thread is bringing people together and creating opportunities to grow.</p>
           </div>
         </div>
         <div className="about-rule"><span /></div>
@@ -103,7 +103,7 @@ function App() {
         <div className="company-intro">
           <h2>Building the systems behind <em>ambitious businesses.</em></h2>
           <div className="company-copy">
-            <p>I help build ESafe Solutions: an end-to-end partner for startups and growing SMEs that need the strategy, systems, and execution to move forward with confidence.</p>
+            <p>As Founder and CEO, I’m building ESAFE Solutions: an end-to-end partner for startups and growing SMEs that need the strategy, systems, and execution to move forward with confidence.</p>
             <p>Rather than stitching together disconnected providers, ESafe brings business strategy, technology, brand, people, finance, and sales together under one roof—turning a clear plan into reliable day-to-day operations.</p>
             <a className="button button--dark button--link" href="https://esafesolutions.co/" target="_blank" rel="noreferrer">Visit ESafe Solutions <Arrow /></a>
           </div>
@@ -132,10 +132,11 @@ function App() {
         </div>
       </section>
 
+<section className="thoughts" id="thoughts" aria-labelledby="thoughts-title"><div className="thoughts-heading"><div className="section-number">03 / THOUGHTS &amp; IDEAS</div><h2 id="thoughts-title">Ideas worth<br /><em>building on.</em></h2><p>Technology, purposeful business, and community are the threads running through my work. Here are three themes that connect them.</p></div><div className="thoughts-list"><article><span>TECHNOLOGY &amp; PEOPLE</span><h3>Start with people. Build with purpose.</h3><p>Useful technology begins with understanding the people who use it. The opportunity is to reduce friction, simplify everyday work, and give teams more room to focus on what matters.</p></article><article><span>BUSINESS &amp; EXECUTION</span><h3>Give ambition a practical foundation.</h3><p>A promising idea needs a clear direction and dependable systems. Connecting strategy, technology, and people turns a vision into steady, day-to-day progress.</p></article><article><span>LEADERSHIP &amp; COMMUNITY</span><h3>Create opportunities to grow together.</h3><p>Business and sport both depend on shared effort. Making space for people to participate, learn, and take responsibility helps a community move forward together.</p></article></div></section>
       <section className="journey" id="journey">
         <div className="journey-header">
-          <div className="section-number section-number--light">03 / JOURNEY</div>
-          <h2>In <em>motion.</em></h2>
+          <div className="section-number section-number--light">04 / LEADERSHIP</div>
+          <h2>Leadership<br /><em>in action.</em></h2>
           <p>From code to the court, I’m drawn to the work that turns shared energy into meaningful progress.</p>
         </div>
         <div className="story-grid">
@@ -158,7 +159,7 @@ function App() {
 
       <section className="connect" id="connect">
         <div className="connect-lead">
-          <div className="section-number">04 / CONNECT</div>
+          <div className="section-number">05 / CONNECT</div>
           <h2>Let’s make<br />an <em>impact.</em></h2>
           <div className="connect-note">
             <p>Open to technology, sports, community, and the next meaningful challenge.</p>
@@ -181,7 +182,7 @@ function App() {
       <footer>
         <button className="footer-brand" onClick={() => scrollTo('top')}>AF<span>.</span></button>
         <p>Arshad Fahmy © {new Date().getFullYear()}</p>
-        <p>Built with intention.</p>
+        <p>Founder & CEO · ESAFE Solutions</p>
         <button className="back-top" onClick={() => scrollTo('top')}>Back to top <Arrow /></button>
       </footer>
     </main>
