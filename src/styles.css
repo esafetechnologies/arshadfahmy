@@ -185,3 +185,36 @@ footer p { margin: 0; color: #a09f96; font: 10px/1.4 var(--mono); letter-spacing
   .hero h1 { font-size: clamp(64px, 12vw, 100px); }
 }
 @media (max-width: 540px) { .thoughts { padding-left: 20px; padding-right: 20px; } }
+
+.beyond { padding: clamp(74px, 9vw, 140px) clamp(20px, 6vw, 96px); background: var(--ink-2); color: var(--paper); }
+.beyond-heading { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: end; margin: 56px 0 64px; }
+.beyond h2 { margin: 0; font: 500 clamp(54px, 6.5vw, 100px)/1.02 var(--serif); letter-spacing: -.055em; }
+.beyond h2 em { color: var(--lime); font-weight: 500; }
+.beyond-intro { max-width: 410px; justify-self: end; }
+.beyond-intro p { color: #c5c4b9; font-size: 17px; line-height: 1.7; }
+.beyond-intro .beyond-lead { color: var(--paper); font-size: 22px; line-height: 1.4; }
+.beyond-intro .text-link { gap: 18px; text-decoration: none; border-bottom: 1px solid var(--lime); padding-bottom: 12px; }
+.reel-rail { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.reel { min-width: 0; }
+.reel-caption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; font: 10px/1.6 var(--mono); color: #b8b7ad; }
+.reel-caption > span { color: var(--lime); }
+.reel-embed { display: block; width: 100%; height: 660px; border: 0; background: #fff; border-radius: 3px; }
+.reel-link { display: flex; justify-content: space-between; align-items: center; padding: 19px 0; border-bottom: 1px solid var(--line-light); color: var(--paper); text-decoration: none; font-size: 13px; }
+.reel-link:hover, .beyond-intro a:hover { color: var(--lime); }
+.beyond-footer { margin-top: 60px; display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+.beyond-footer p { margin: 0; font-size: 20px; line-height: 1.5; }
+.beyond-footer p span { display: block; margin-top: 8px; color: #b8b7ad; font-size: 14px; }
+.beyond-footer .button { flex-shrink: 0; }
+.reel-note { margin: 28px 0 0; color: #b8b7ad; font-size: 12px; line-height: 1.6; }
+@media (min-width: 881px) and (max-width: 1200px) {
+  .desktop-nav { gap: 15px; margin-left: 0; }
+  .nav-contact { display: none; }
+}
+@media (max-width: 880px) {
+  .beyond-heading { grid-template-columns: 1fr; gap: 32px; margin-top: 38px; }
+  .beyond-intro { justify-self: start; max-width: 550px; }
+  .reel-rail { grid-template-columns: 1fr; gap: 42px; max-width: 480px; margin: 0 auto; }
+  .beyond-footer { align-items: flex-start; flex-direction: column; }
+  .mobile-menu { overflow-y: auto; }
+  .mobile-menu button { font-size: clamp(26px, 5vw, 34px); padding: 17px 0; }
+}

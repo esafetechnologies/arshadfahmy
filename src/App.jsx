@@ -5,10 +5,18 @@ import heroCutout from './assets/arshad-cutout.png'
 import profileImage from './assets/arshad-profile.jpg'
 
 const socialLinks = [
+  { label: 'Instagram', handle: '@arshad_fahmy', href: 'https://www.instagram.com/arshad_fahmy/', icon: 'ig' },
   { label: 'LinkedIn', handle: '@arshad-fahmy', href: 'https://lk.linkedin.com/in/arshad-fahmy', icon: 'in' },
   { label: 'Stack Overflow', handle: 'Arshad Fahmy', href: 'https://stackoverflow.com/users/18627119/arshad-fahmy', icon: 'so' },
   { label: 'YouTube', handle: 'BasketballLK', href: 'https://www.youtube.com/@BasketballLK', icon: 'yt' },
   { label: 'TikTok', handle: '@slbasketballfans', href: 'https://www.tiktok.com/@slbasketballfans', icon: 'tt' },
+]
+
+// Public Reel permalinks verified on the profile; Instagram hosts the media.
+const instagramReels = [
+  { id: 'DdIwk-PzjTi', date: '2026-09-10', label: 'September 10, 2026' },
+  { id: 'DWMVF2NExHP', date: '2026-03-22', label: 'March 22, 2026' },
+  { id: 'C7OEdk_iqqa', date: '2024-05-20', label: 'May 20, 2024' },
 ]
 
 function Arrow({ diagonal = false }) {
@@ -48,6 +56,7 @@ function App() {
             <button onClick={() => scrollTo('company')}>ESafe</button>
             <button onClick={() => scrollTo('thoughts')}>Thoughts &amp; Ideas</button><button onClick={() => scrollTo('journey')}>Leadership</button>
             <button onClick={() => scrollTo('connect')}>Connect</button>
+            <button onClick={() => scrollTo('beyond')}>Beyond the Founder</button>
           </div>
           <a className="nav-contact" href="https://lk.linkedin.com/in/arshad-fahmy" target="_blank" rel="noreferrer">View LinkedIn <Arrow /></a>
           <button className="mobile-nav-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-controls="mobile-menu">
@@ -59,6 +68,8 @@ function App() {
           <button onClick={() => scrollTo('about')}>Biography <Arrow /></button>
           <button onClick={() => scrollTo('company')}>ESafe <Arrow /></button>
           <button onClick={() => scrollTo('journey')}>Leadership <Arrow /></button>
+          <button onClick={() => scrollTo('thoughts')}>Thoughts &amp; Ideas <Arrow /></button>
+          <button onClick={() => scrollTo('beyond')}>Beyond the Founder <Arrow /></button>
           <button onClick={() => scrollTo('connect')}>Connect <Arrow /></button>
         </div>
 
@@ -105,7 +116,7 @@ function App() {
           <div className="company-copy">
             <p>As Founder and CEO, I’m building ESAFE Solutions: an end-to-end partner for startups and growing SMEs that need the strategy, systems, and execution to move forward with confidence.</p>
             <p>Rather than stitching together disconnected providers, ESafe brings business strategy, technology, brand, people, finance, and sales together under one roof—turning a clear plan into reliable day-to-day operations.</p>
-            <a className="button button--dark button--link" href="https://esafesolutions.co/" target="_blank" rel="noreferrer">Visit ESafe Solutions <Arrow /></a>
+            <a className="button button--dark button--link" href="https://esafe.lk/" target="_blank" rel="noreferrer">Visit ESafe Solutions <Arrow /></a>
           </div>
         </div>
 
@@ -151,6 +162,40 @@ function App() {
         </div>
       </section>
 
+      <section className="beyond" id="beyond" aria-labelledby="beyond-title">
+        <div className="section-number section-number--light">05 / BEYOND THE FOUNDER</div>
+        <div className="beyond-heading">
+          <h2 id="beyond-title">The person.<br />The purpose.<br /><em>The everyday.</em></h2>
+          <div className="beyond-intro">
+            <p className="beyond-lead">Get to know Arshad, beyond the title.</p>
+            <p>A business introduction tells part of the story. These moments from my Instagram offer a more personal look at life beyond the desk.</p>
+            <a className="text-link text-link--light" href="https://www.instagram.com/arshad_fahmy/" target="_blank" rel="noreferrer">Explore @arshad_fahmy <Arrow diagonal /></a>
+          </div>
+        </div>
+        <div className="reel-rail" aria-label="Selected Instagram videos">
+          {instagramReels.map((reel, index) => (
+            <article className="reel" key={reel.id}>
+              <div className="reel-caption"><span>0{index + 1} / INSTAGRAM</span><time dateTime={reel.date}>{reel.label}</time></div>
+              <iframe
+                className="reel-embed"
+                src={`https://www.instagram.com/reel/${reel.id}/embed/`}
+                title={`Instagram Reel by Arshad Fahmy — ${reel.label}`}
+                loading="lazy"
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+              <a className="reel-link" href={`https://www.instagram.com/reel/${reel.id}/`} target="_blank" rel="noreferrer">Watch on Instagram<span className="sr-only"> — {reel.label}</span><Arrow diagonal /></a>
+            </article>
+          ))}
+        </div>
+        <div className="beyond-footer">
+          <p>Good connections start with a real conversation.<span>For business, community, or simply getting to know each other.</span></p>
+          <button className="button button--lime" onClick={() => scrollTo('connect')}>Let’s connect <Arrow /></button>
+        </div>
+        <p className="reel-note">Videos are hosted by Instagram. If a video is unavailable here, use its “Watch on Instagram” link.</p>
+      </section>
+
       <section className="principle" aria-label="Personal principle">
         <div className="principle-line" />
           <p>Build with purpose.<br /><em>Bring people together.</em></p>
@@ -159,7 +204,7 @@ function App() {
 
       <section className="connect" id="connect">
         <div className="connect-lead">
-          <div className="section-number">05 / CONNECT</div>
+          <div className="section-number">06 / CONNECT</div>
           <h2>Let’s make<br />an <em>impact.</em></h2>
           <div className="connect-note">
             <p>Open to technology, sports, community, and the next meaningful challenge.</p>
